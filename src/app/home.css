@@ -1,0 +1,110 @@
+:root {
+    --background: #ffffff;
+    --foreground: #171717;
+    --Neutral950: #000000;
+    --Neutral900: #111111;
+    --Neutral700: #444444;
+    --Neutral600: rgb(76, 76, 76);
+    --Neutral400: #8e8e8e;
+    --Neutral100: #EDEDED;
+    --Neutral0: #fff;
+    --Slate: #242b37;
+    --Slate500: #5C6779;
+    --Red500: #B54949;
+    --Stone: #9E7F66;
+    --forPaddingLeftAlign: calc(5rem + 70px);
+}
+
+
+/* /* this is the headContainer  */
+
+.logoSide {
+    background: #444444;
+    flex: 1;
+    padding: 4rem;
+    padding-left: 5rem;
+    padding-right: 1rem;
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+.logo {
+    height: 2rem;
+    width: auto;
+    margin-bottom: 4rem;
+    object-fit: contain;
+    align-self: flex-start;
+    margin-left: 70px;
+
+
+}
+
+
+
+.logoSide button {
+    padding-left: calc(5rem + 100px);
+    border: solid var(--Neutral100) 1px;
+    margin-left: 70px;
+    text-align: center;
+    padding: 1rem;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    margin-top: 1.8rem;
+    color: var(--Neutral100);
+    font-weight: bolder;
+    margin-bottom: 5rem;
+}
+
+
+.logoContent p {
+    font-size: clamp(15px, 21px, 27px);
+    width: 130%;
+    margin-top: 1.8rem;
+
+}
+
+
+.HONE {
+    font-size: clamp(30px, 52px, 54px);
+    color: #EDEDED;
+    position: relative;
+    left: 70px;
+    /* pushes into sibling */
+
+    z-index: 2;
+
+}
+
+.HONE h1 {
+    z-index: 2;
+}
+
+.HONE p {
+    z-index: 2;
+}
+
+
+
+
+
+/*  */
+.hero {
+    background: #8e8e8e;
+    flex: 2.9;
+
+
+}
+
+
+.foodHero {
+    filter: brightness(1.4);
+    height: 100%;
+    width: 200%;
+}
+
+
+.HeadContainer {
+    display: flex;
+}
